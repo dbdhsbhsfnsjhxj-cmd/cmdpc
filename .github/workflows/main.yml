@@ -262,7 +262,6 @@ jobs:
           sQza7xzA1mNt1fYK87f97Mx4XHCXEr4dYEyCWnZF/ulv/cvjm+aqRBdJIeRNk6g+XW3Sy2n8mEvoV5XhDG3SaFThArcQkeukquR2leNC9M6rM59SyTPdePAI
           iNnjeiDl0BXVYI+vm68Po0zKvZD6qFzQtNt8RpdFzr5pf/GowUNR5FpaJztN0DIaTXAlR3Zj1QyLqQpyFKLEFbiQ+HvJr0OqbxJ0l8hK1C+mMpmZ9jsMBP57
           73pLUThiJzKCej+s/fi6vX2FekHn3OssNxa2yudCj2Osxt3mfv2OClek6+HWFfLLIWoWKlyM2s/hs0+mphEX6er/vEG7ywcncoxRIMP9NBsn
-          # HIER_REST_DES_PAYLAODS_AUS_DER_ORIGINALDATEI_EINFUEGEN
           '@
             $zip = Join-Path $env:RUNNER_TEMP "techdecode-desktop.zip"
           [IO.File]::WriteAllBytes($zip, [Convert]::FromBase64String($payload))
